@@ -74,16 +74,6 @@ lib/
 
 ---
 
-## 📱 Ekran Görüntüsü
-
-> (Buraya proje ekran görüntüsü ekleyebilirsin)
-
-```
-![App Screenshot](assets/screenshot.png)
-```
-
----
-
 ## 🛠 Kurulum
 
 1. Flutter SDK kurulu olmalı (Flutter 3.13+ önerilir)
@@ -121,31 +111,6 @@ Bu proje sayesinde:
 
 ---
 
-## 🧼 Clean Code Yaklaşımı
-
-- Her input ayrı widget
-- Single Responsibility Principle
-- Okunabilir dosya yapısı
-- Genişletilebilir mimari
-
----
-
-## 🔮 Geliştirme Fikirleri
-
-- Riverpod / Bloc entegrasyonu
-- Form verilerini JSON’a dönüştürme
-- API bağlantısı
-- BottomSheet özet ekranı
-- Responsive tablet layout
-
----
-
-## 📌 SEO Anahtar Kelimeler
-
-flutter material 3, flutter form tasarımı, flutter clean code, flutter modern ui, flutter öğrenci kayıt formu, material 3 örnek proje
-
----
-
 ## 👨‍💻 Geliştirici
 
 Flutter öğrenenler ve ileri seviye geliştiriciler için hazırlanmıştır.
@@ -155,4 +120,10 @@ Flutter öğrenenler ve ileri seviye geliştiriciler için hazırlanmıştır.
 ## ⭐ Destek
 
 Projeyi beğendiyseniz ⭐ vermeyi unutmayın!
+
+## 📱 Ekran Görüntüsü
+
+```
+<img width="569" height="1090" alt="Ekran Resmi 2026-02-18 11 40 40" src="https://github.com/user-attachments/assets/4e241c77-0878-45da-a5af-c64058d5b5d5" />
+```
 
