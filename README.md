@@ -123,7 +123,5 @@ Projeyi beğendiyseniz ⭐ vermeyi unutmayın!
 
 ## 📱 Ekran Görüntüsü
 
-```
 <img width="569" height="1090" alt="Ekran Resmi 2026-02-18 11 40 40" src="https://github.com/user-attachments/assets/4e241c77-0878-45da-a5af-c64058d5b5d5" />
-```
 
